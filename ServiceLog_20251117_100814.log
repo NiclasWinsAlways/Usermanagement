@@ -1,0 +1,34 @@
+﻿
+
+ServiceName : CDPUserSvc_abb97
+DisplayName : Brugertjeneste til platformen til tilsluttede enheder_abb97
+ProcessId   : 8376
+CPU         : 6,96875
+MemoryMB    : 18,92
+
+ServiceName : cbdhsvc_abb97
+DisplayName : Brugertjeneste til udklipsholder_abb97
+ProcessId   : 9716
+CPU         : 2,96875
+MemoryMB    : 21,47
+
+ServiceName : WpnUserService_abb97
+DisplayName : Windows Push-beskedbrugertjenester_abb97
+ProcessId   : 8436
+CPU         : 1
+MemoryMB    : 27,61
+
+ServiceName : BluetoothUserService_abb97
+DisplayName : Tjenesten Bluetooth-brugersupport_abb97
+ProcessId   : 8388
+CPU         : 0,234375
+MemoryMB    : 6,38
+
+ServiceName : OneSyncSvc_abb97
+DisplayName : Synkroniseringsvært_abb97
+ProcessId   : 4040
+CPU         : 0,15625
+MemoryMB    : 12,35
+
+
+

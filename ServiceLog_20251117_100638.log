@@ -1,0 +1,64 @@
+﻿
+
+ServiceName : CDPUserSvc_abb97
+DisplayName : Brugertjeneste til platformen til tilsluttede enheder_abb97
+ProcessId   : 8376
+CPU         : 6,90625
+MemoryMB    : 18,88
+
+ServiceName : cbdhsvc_abb97
+DisplayName : Brugertjeneste til udklipsholder_abb97
+ProcessId   : 9716
+CPU         : 2,90625
+MemoryMB    : 21,46
+
+ServiceName : WpnUserService_abb97
+DisplayName : Windows Push-beskedbrugertjenester_abb97
+ProcessId   : 8436
+CPU         : 0,984375
+MemoryMB    : 27,62
+
+ServiceName : BluetoothUserService_abb97
+DisplayName : Tjenesten Bluetooth-brugersupport_abb97
+ProcessId   : 8388
+CPU         : 0,234375
+MemoryMB    : 6,36
+
+ServiceName : OneSyncSvc_abb97
+DisplayName : Synkroniseringsvært_abb97
+ProcessId   : 4040
+CPU         : 0,15625
+MemoryMB    : 12,35
+
+ServiceName : WinDefend
+DisplayName : Tjenesten Microsoft Defender Antivirus
+ProcessId   : 6100
+CPU         : 
+MemoryMB    : 216,28
+
+ServiceName : MSSQL$MSSQLSERVER02
+DisplayName : SQL Server (MSSQLSERVER02)
+ProcessId   : 6148
+CPU         : 
+MemoryMB    : 104,46
+
+ServiceName : MSSQL$MSSQLSERVER01
+DisplayName : SQL Server (MSSQLSERVER01)
+ProcessId   : 6200
+CPU         : 
+MemoryMB    : 95,75
+
+ServiceName : MSSQLSERVER
+DisplayName : SQL Server (MSSQLSERVER)
+ProcessId   : 6164
+CPU         : 
+MemoryMB    : 90,57
+
+ServiceName : HpTouchpointAnalyticsService
+DisplayName : HP Analytics service
+ProcessId   : 2972
+CPU         : 
+MemoryMB    : 48,14
+
+
+
